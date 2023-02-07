@@ -52,4 +52,4 @@ Qui sarà disponibile la lista dei pazienti assistiti, cliccando su uno di essi 
 In alto a destra ci sarà un icona che porterà alla schermata delle notifiche del tutore, è possibile segnare una notifica come letta facendo uno swipe verso sinistra sulla card della notifica e poi cliccando sull'icona che comparirà.
 
 ### Architecture
-For business logic architecture see: (Link)[]
+For business logic architecture see: [Link](https://github.com/C01-GlucoseGuardian/mobileApp/wiki#:~:text=Architecture-,Business%20Logic%20Architecture,-Add%20a%20custom)
