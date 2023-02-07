@@ -50,3 +50,6 @@ Una volta installata l'applicazione e avviata ci si troverà di fronte ad una in
 Qui sarà disponibile la lista dei pazienti assistiti, cliccando su uno di essi si accederà ai suoi dati personali (vedasi manuale d'uso paziente, è tutto uguale, tranne che le sue notifiche non saranno ovviamente mostrate).
 
 In alto a destra ci sarà un icona che porterà alla schermata delle notifiche del tutore, è possibile segnare una notifica come letta facendo uno swipe verso sinistra sulla card della notifica e poi cliccando sull'icona che comparirà.
+
+### Architecture
+For business logic architecture see: (Link)[]
